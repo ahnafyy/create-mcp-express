@@ -1,0 +1,51 @@
+{
+  "name": "create-mcp-express",
+  "version": "1.0.0",
+  "description": "Scaffold a new Model Context Protocol (MCP) server with Express.js",
+  "main": "dist/index.js",
+  "bin": {
+    "create-mcp-express": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && npm run copy-templates",
+    "copy-templates": "cp -r template dist/",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "express",
+    "scaffold",
+    "cli",
+    "template",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "validate-npm-package-name": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.10.5",
+    "@types/validate-npm-package-name": "^4.0.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahnafyy/mcp-poc.git",
+    "directory": "create-mcp-express"
+  },
+  "files": [
+    "dist",
+    "template"
+  ]
+}
