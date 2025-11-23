@@ -1,6 +1,6 @@
 # MCP Express Server Template
 
-> A production-ready template for building Model Context Protocol (MCP) servers with Express.js and TypeScript.
+Quickly scaffold a new Model Context Protocol (MCP) server with Express.js.
 
 ## 🎯 Two Ways to Use This Repository
 
